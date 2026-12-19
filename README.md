@@ -18,4 +18,5 @@ Feature ablation, preprocessing/hyperparameter tuning, split validation, and sta
 ## Files
 - `03_RFM_Feature_Engineering_Tuning_Validation.ipynb`
 - `01_task3_ablated_comparison.png`
-- `rfm_customer_segments_v3.csv` (optional)
+- `rfm_customer_segments_v3.csv`
+
